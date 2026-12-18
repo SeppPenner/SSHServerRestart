@@ -72,7 +72,7 @@ and starting the executable: with the shipped `Config.xml` it points at the unre
 address `202.202.202.202`, so the run ends in the connection timeout without touching any real
 hardware.
 
-- Single target framework `net10.0-windows`, no multi-targeting. `RuntimeIdentifiers` is `win-x64`.
+- Single target framework `net11.0-windows`, no multi-targeting. `RuntimeIdentifiers` is `win-x64`.
 - All build properties live directly in the single `.csproj`. There is **no**
   `Directory.Build.props` in this repository.
 - `TreatWarningsAsErrors` is enabled, so every warning breaks the build, NuGet warnings (`NU****`)
